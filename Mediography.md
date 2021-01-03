@@ -3,3 +3,6 @@
 * [A Monadic Combinator Compiler Generator](https://www.researchgate.net/publication/242479622_Mimico_A_Monadic_Combinator_Compiler_Generator) - Carlos Camarão and Lucília Figueiredo
 * [Monads for functional programming](https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf) - Philip Wadler
 * [Higher-Order Functions for Parsing](http://www.cs.nott.ac.uk/~pszgmh/parsing.pdf) - Graham Hutton
+
+## Videos
+* [Functional Parsing](https://www.youtube.com/watch?v=dDtZLm7HIJs) - Computerphile
