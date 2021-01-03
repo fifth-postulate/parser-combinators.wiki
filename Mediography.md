@@ -6,3 +6,5 @@
 
 ## Videos
 * [Functional Parsing](https://www.youtube.com/watch?v=dDtZLm7HIJs) - Computerphile
+* [Understanding Parser Combinators](https://www.youtube.com/watch?v=RDalzi7mhdY) - Scott Wlaschin
+* [How Parser Combinators Work](https://www.youtube.com/watch?v=6oQLRhw5Ah0&list=PLP29wDx6QmW5yfO1LAgO8kU3aQEj8SIrU) - Low Level JavaScript
