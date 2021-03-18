@@ -4,6 +4,7 @@
 * [Monads for functional programming](https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf) - Philip Wadler
 * [Higher-Order Functions for Parsing](http://www.cs.nott.ac.uk/~pszgmh/parsing.pdf) - Graham Hutton
 * [Functional Pearls](https://www.cs.nott.ac.uk/~pszgmh/pearl.pdf) - Graham Hutton & Erik Meijer
+* [Functional Parsers](https://www.researchgate.net/publication/2426266_Functional_Parsers) - Jeroen Fokker
 
 ## Videos
 * [Functional Parsing](https://www.youtube.com/watch?v=dDtZLm7HIJs) - Computerphile
